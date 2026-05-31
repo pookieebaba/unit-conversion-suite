@@ -1,0 +1,13 @@
+{
+  "name": "unit-conversion-suite",
+  "version": "1.0.0",
+  "description": "Full-stack Unit Conversion Suite with Auth, History, Favorites",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install",
+    "backend": "cd backend && npm run dev",
+    "start": "cd backend && npm start"
+  },
+  "author": "Shubham Sood",
+  "license": "MIT"
+}

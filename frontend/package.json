@@ -1,0 +1,12 @@
+{
+  "name": "unit-conversion-suite-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Unit Conversion Suite",
+  "scripts": {
+    "start": "npx serve public -l 3000",
+    "dev": "npx live-server public --port=3000"
+  },
+  "keywords": ["unit-conversion", "frontend"],
+  "author": "Shubham Sood",
+  "license": "MIT"
+}
